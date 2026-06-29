@@ -1,0 +1,12 @@
+@"
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/processed/
+results/*.html
+results/*.json
+pulse.egg-info/
+"@ | Out-File -Encoding utf8 .gitignore
+
+
